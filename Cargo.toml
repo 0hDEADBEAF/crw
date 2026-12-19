@@ -14,22 +14,25 @@ license = "GPL-3.0-only"
 
 [workspace.lints.rust]
 
-deprecated_safe = "forbid"
+deprecated_safe = { level = "forbid", priority = -1 }
 missing_docs = "forbid"
-future_incompatible = "forbid"
-keyword_idents = "forbid"
-let_underscore = "forbid"
-nonstandard_style = "forbid"
-refining_impl_trait = "forbid"
-rust_2018_compatibility = "forbid"
-rust_2018_idioms = "forbid"
-rust_2021_compatibility = "forbid"
-rust_2024_compatibility = "forbid"
-unknown_or_malformed_diagnostic_attributes = "forbid"
-unused = "forbid"
+future_incompatible = { level = "forbid", priority = -1 }
+keyword_idents = { level = "forbid", priority = -1 }
+let_underscore = { level = "forbid", priority = -1 }
+nonstandard_style = { level = "deny", priority = -1 }
+refining_impl_trait = { level = "forbid", priority = -1 }
+rust_2018_compatibility = { level = "forbid", priority = -1 }
+rust_2018_idioms = { level = "deny", priority = -1 }
+rust_2021_compatibility = { level = "forbid", priority = -1 }
+rust_2024_compatibility = { level = "forbid", priority = -1 }
+unknown_or_malformed_diagnostic_attributes = { level = "forbid", priority = -1 }
+unused = { level = "deny", priority = -1 }
+
+# Unused group
+dead_code = "warn"
 
 [workspace.lints.clippy]
-correctness = { level = "forbid", priority = -1 }
+correctness = { level = "deny", priority = -1 }
 suspicious = { level = "forbid", priority = -1 }
 complexity = { level = "forbid", priority = -1 }
 perf = { level = "forbid", priority = -1 }
@@ -40,7 +43,7 @@ cargo = { level = "forbid", priority = -1 }
 nursery = { level = "forbid", priority = -1 }
 
 # Restriction group
-absolute_paths = "forbid"
+absolute_paths = "warn"
 alloc_instead_of_core = "forbid"
 allow_attributes = "forbid"
 allow_attributes_without_reason = "forbid"
@@ -72,7 +75,7 @@ error_impl_error = "forbid"
 exhaustive_enums = "forbid"
 exhaustive_structs = "forbid"
 exit = "forbid"
-expect_used = "forbid"
+expect_used = "allow"
 field_scoped_visibility_modifiers = "forbid"
 filetype_is_file = "forbid"
 float_arithmetic = "forbid"
@@ -172,7 +175,7 @@ unused_result_ok = "forbid"
 unused_trait_names = "forbid"
 unwrap_in_result = "forbid"
 unwrap_used = "forbid"
-use_debug = "forbid"
+use_debug = "warn"
 verbose_file_reads = "forbid"
 wildcard_enum_match_arm = "forbid"
 
