@@ -11,8 +11,8 @@
       "effects": [
         "+1C"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Copper",
       "purpose": "Basic",
       "types": [
@@ -30,8 +30,8 @@
       "effects": [
         "+2C"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Silver",
       "purpose": "Basic",
       "types": [
@@ -49,8 +49,8 @@
       "effects": [
         "+3C"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Gold",
       "purpose": "Basic",
       "types": [
@@ -68,8 +68,8 @@
       "effects": [
         "+1VP"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Estate",
       "purpose": "Basic",
       "types": [
@@ -87,8 +87,8 @@
       "effects": [
         "+3VP"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Duchy",
       "purpose": "Basic",
       "types": [
@@ -106,8 +106,8 @@
       "effects": [
         "+3VP"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Province",
       "purpose": "Basic",
       "types": [
@@ -125,8 +125,8 @@
       "effects": [
         "-1VP"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Curse",
       "purpose": "Basic",
       "types": [
@@ -144,8 +144,8 @@
       "effects": [
         "Reveal cards from your deck until your reveal 2 Treasure cards. Put those Treasure cards into your hand and discard the other revealed cards."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Adventurer",
       "purpose": "Basic",
       "removed": true,
@@ -165,8 +165,8 @@
         "Gain a card to your hand costing up to 5C.",
         "Put a card from your hand onto your deck."
       ],
-      "expansion": "Base",
       "expansion_edition": "Second edition",
+      "expansion_name": "Base",
       "name": "Artisan",
       "purpose": "Kingdom",
       "types": [
@@ -185,8 +185,8 @@
         "Gain a Gold.",
         "Each other player reveals the top 2 cards of their deck, trashes a revealed Treasure other than Copper, and discards the rest."
       ],
-      "expansion": "Base",
       "expansion_edition": "Second edition",
+      "expansion_name": "Base",
       "name": "Bandit",
       "purpose": "Kingdom",
       "types": [
@@ -206,8 +206,8 @@
         "Gain a Silver onto your deck.",
         "Each other player reveals a Victory card from their hand and puts it onto their deck (or reveals a hand with no Victory cards)."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Bureaucrat",
       "purpose": "Kingdom",
       "types": [
@@ -227,8 +227,8 @@
         "+1A",
         "Discard any number of cards. +1 Card per card discarded."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Cellar",
       "purpose": "Kingdom",
       "types": [
@@ -247,8 +247,8 @@
         "+2C",
         "You may immediatly put your deck into your discard pile."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Chancellor",
       "purpose": "Kingdom",
       "removed": true,
@@ -267,8 +267,8 @@
       "effects": [
         "Trash up to 4 cards from your hand."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Chapel",
       "purpose": "Kingdom",
       "types": [
@@ -288,8 +288,8 @@
         "+1B",
         "Each other player draws a card."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Council Room",
       "purpose": "Kingdom",
       "types": [
@@ -308,8 +308,8 @@
         "Trash this card.",
         "Gain a card costing up to 5C."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Feast",
       "purpose": "Kingdom",
       "removed": true,
@@ -330,8 +330,8 @@
         "+1B",
         "+2C"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Festival",
       "purpose": "Kingdom",
       "types": [
@@ -349,8 +349,8 @@
       "effects": [
         "Worth 1VP per 10 cards you have (round down)."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Gardens",
       "purpose": "Kingdom",
       "types": [
@@ -370,8 +370,8 @@
         "+1A",
         "Look through your discard pile. You may put a card from it onto your deck."
       ],
-      "expansion": "Base",
       "expansion_edition": "Second edition",
+      "expansion_name": "Base",
       "name": "Harbinger",
       "purpose": "Kingdom",
       "types": [
@@ -390,8 +390,8 @@
         "+2 Cards",
         "+1A"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Laboratory",
       "purpose": "Kingdom",
       "types": [
@@ -409,8 +409,8 @@
       "effects": [
         "Draw until you have 7 cards in hand, skipping any Action cards you choose to; set those aside, discarding them afterwards."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Library",
       "purpose": "Kingdom",
       "types": [
@@ -431,8 +431,8 @@
         "+1B",
         "+1C"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Market",
       "purpose": "Kingdom",
       "types": [
@@ -452,8 +452,8 @@
         "+1A",
         "The first time you play a Silver this turn, +1C."
       ],
-      "expansion": "Base",
       "expansion_edition": "Second edition",
+      "expansion_name": "Base",
       "name": "Merchant",
       "purpose": "Kingdom",
       "types": [
@@ -472,8 +472,8 @@
         "+2C",
         "Each other player discards down to 3 cards in hand."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Militia",
       "purpose": "Kingdom",
       "types": [
@@ -492,8 +492,8 @@
       "effects": [
         "You may trash a Treasure from your hand. Gain a Treasure to your hand costing up to 3C more than it."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Mine",
       "purpose": "Kingdom",
       "types": [
@@ -511,13 +511,15 @@
       "effects": [
         "+2 Cards"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Moat",
       "purpose": "Kingdom",
       "reaction": {
         "condition": "When another player plays an Attack card.",
-        "effect": "You may first reveal this card from your hand, to be unaffected by the Attack card."
+        "effects": [
+          "You may first reveal this card from your hand, to be unaffected by the Attack card."
+        ]
       },
       "types": [
         "Action",
@@ -535,8 +537,8 @@
       "effects": [
         "You may trash a Copper from your hand for +3C."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Moneylender",
       "purpose": "Kingdom",
       "types": [
@@ -557,8 +559,8 @@
         "+1C",
         "Discard a card per empty Supply pile."
       ],
-      "expansion": "Base",
       "expansion_edition": "Second edition",
+      "expansion_name": "Base",
       "name": "Poacher",
       "purpose": "Kingdom",
       "types": [
@@ -576,8 +578,8 @@
       "effects": [
         "Trash a card from your hand. Gain a card costing up to 2C more than it."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Remodel",
       "purpose": "Kingdom",
       "types": [
@@ -597,8 +599,8 @@
         "+1A",
         "Look at the top 3 cards of your deck. Trash and/or discard any number of them. Put the rest back on top in any order."
       ],
-      "expansion": "Base",
       "expansion_edition": "Second edition",
+      "expansion_name": "Base",
       "name": "Sentry",
       "purpose": "Kingdom",
       "types": [
@@ -616,8 +618,8 @@
       "effects": [
         "+3 Cards"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Smithy",
       "purpose": "Kingdom",
       "types": [
@@ -637,8 +639,8 @@
         "+1A",
         "Each player (including you) reveals the top card of their deck and either discards it or puts it back, your choice."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Spy",
       "purpose": "Kingdom",
       "removed": true,
@@ -658,8 +660,8 @@
       "effects": [
         "Each other player reveals the top 2 cards of their deck. If they revealed any Treasure cards, they trash one of them that you choose. You may gain any or all of these trashed cards. They discard the other revealed cards."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Thief",
       "purpose": "Kingdom",
       "removed": true,
@@ -679,8 +681,8 @@
       "effects": [
         "You may play an Action card from your hand twice."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Throne Room",
       "purpose": "Kingdom",
       "types": [
@@ -699,8 +701,8 @@
         "+2C",
         "Discard the top card of your deck. If it's an Action card, you may play it."
       ],
-      "expansion": "Base",
       "expansion_edition": "Second edition",
+      "expansion_name": "Base",
       "name": "Vassal",
       "purpose": "Kingdom",
       "types": [
@@ -719,8 +721,8 @@
         "+1 Card",
         "+2A"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Village",
       "purpose": "Kingdom",
       "types": [
@@ -739,8 +741,8 @@
         "+2 Cards",
         "Each other player gains a Curse."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Witch",
       "purpose": "Kingdom",
       "types": [
@@ -760,8 +762,8 @@
         "+1B",
         "+2C"
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Woodcutter",
       "purpose": "Kingdom",
       "removed": true,
@@ -780,8 +782,8 @@
       "effects": [
         "Gain a card costing up to 4C."
       ],
-      "expansion": "Base",
       "expansion_edition": "First edition",
+      "expansion_name": "Base",
       "name": "Workshop",
       "purpose": "Kingdom",
       "types": [

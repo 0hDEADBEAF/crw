@@ -9,6 +9,12 @@ keywords = ["dominion"]
 categories = ["games"]
 
 [dependencies]
+chrono = { version = "0.4.45", features = ["serde"] }
+
+[build-dependencies]
+chrono = { version = "0.4.45", features = ["serde"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
 
 [lints]
 workspace = true
